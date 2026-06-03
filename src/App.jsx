@@ -38,7 +38,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:3001/ask",
+        "https://jee-ai-tutor.onrender.com/ask",
         {
           method: "POST",
           headers: {
